@@ -1,4 +1,4 @@
-Converting a robot model defined with `Link` in MATLAB to one defined with `sympybotics.RobotDef`
+Converting a robot model defined with `Link` in MATLAB to one defined with `sympybotics.RobotDef`:
 
 - `Link` with `'offset', 90*(pi/180)` shall become `'q+(pi/2)'`
 - `Ia` shall take the value `(G**2)*Jm`
